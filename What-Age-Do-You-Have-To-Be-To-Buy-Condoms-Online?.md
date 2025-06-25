@@ -26,7 +26,7 @@ In places like California, there’s more access to reproductive health services
 Most online condom retailers offer more than just standard products. They often give you access to specialty sizes, different textures, and even vegan-friendly options. That doesn’t mean the process is complex. You just scroll, click, pay, and wait for delivery. It’s simple and stress-free. And because there’s no conversation involved, it can be a relief if you're new to buying them.
 
 ## Why Access Matters For All Ages
-Sexual health shouldn't be limited by fear, embarrassment, or confusion about the rules. Being able to get condoms easily—no matter your age—is part of making safe choices. Removing age barriers helps protect teens and young adults from unintended pregnancies and STDs. That’s why public health organizations support open access.
+Sexual health shouldn't be limited by fear, embarrassment, or [confusion about the rules](https://github.com/uxebu/confusion). Being able to get condoms easily—no matter your age—is part of making safe choices. Removing age barriers helps protect teens and young adults from unintended pregnancies and STDs. That’s why public health organizations support open access.
 
 ## Final Thought
 So, how old do you need to be to buy condoms online? There’s no set age. Whether you’re 14, 16, or older, you can buy condoms legally in the U.S.—online or in stores. The biggest barrier isn’t the law; it’s comfort and confidence. Knowing your rights can make all the difference. Online shopping makes the whole process easier and more private, especially for younger people who are just starting to take control of their sexual health.
